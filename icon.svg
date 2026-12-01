@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <!-- Same Concept B mark as the app icon, tightened and thickened so the route and the green destination still read at 16px. -->
+  <style>
+    .light { display: block; }
+    .dark { display: none; }
+    @media (prefers-color-scheme: dark) {
+      .light { display: none; }
+      .dark { display: block; }
+    }
+  </style>
+  <g class="light">
+    <rect width="32" height="32" fill="#0B0B0C"/>
+    <path
+      d="M4.59375 24.0078125 L4.59375 8.3828125 L16 17.7578125 L27.40625 8.3828125 L27.40625 24.0078125"
+      stroke="#EDEDED"
+      stroke-width="3.125"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      fill="none"
+    />
+    <circle cx="4.59375" cy="24.0078125" r="1.875" fill="#EDEDED"/>
+    <circle cx="27.40625" cy="24.0078125" r="2.5" fill="#34D399"/>
+  </g>
+  <g class="dark">
+    <rect width="32" height="32" fill="#FAFAF9"/>
+    <path
+      d="M4.59375 24.0078125 L4.59375 8.3828125 L16 17.7578125 L27.40625 8.3828125 L27.40625 24.0078125"
+      stroke="#0B0B0C"
+      stroke-width="3.125"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      fill="none"
+    />
+    <circle cx="4.59375" cy="24.0078125" r="1.875" fill="#0B0B0C"/>
+    <circle cx="27.40625" cy="24.0078125" r="2.5" fill="#34D399"/>
+  </g>
+</svg>
