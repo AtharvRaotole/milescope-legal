@@ -7,5 +7,5 @@ window.MILESCOPE_LEGAL = {
   /** Origin only, no trailing slash. Example: https://yourname.github.io/milescope-legal */
   baseUrl: 'https://atharvraotole.github.io/milescope-legal',
   operatorName: 'Dheeresha Parmar',
-  effectiveDate: 'November 30, 2026',
+  effectiveDate: 'December 6, 2026',
 };

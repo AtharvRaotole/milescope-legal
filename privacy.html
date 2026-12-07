@@ -156,147 +156,79 @@
         <a href="index.html" class="back-link">&larr; Back to Legal</a>
 
         <h1>Privacy Policy</h1>
-        <p class="last-updated">Effective date: November 30, 2026</p>
+        <p class="last-updated">Effective date: December 6, 2026</p>
 
-        <p>Operator: Dheeresha Parmar (individual). Contact: <a href="support.html" data-legal-mailto data-legal-email>the support page</a>.</p>
-        <p>This Privacy Policy describes what MileScope does with information on your device. MileScope is a mileage tracking app. There is no MileScope account and no MileScope backend that stores your trip log.</p>
+        <p>MileScope logs your driving miles for taxes. Your trips are stored on your iPhone. There is no MileScope account, and no MileScope server that holds your trips or your location.</p>
+        <p>Questions: <a href="mailto:milescope.app@gmail.com" data-legal-mailto data-legal-email>milescope.app@gmail.com</a>.</p>
 
-        <h2>Plain summary</h2>
+        <h2>The short version</h2>
         <ul>
-            <li>Trip, vehicle, and odometer data live in an on-device SQLite database.</li>
-            <li>Background location is used only to detect and record drives for mileage logging.</li>
-            <li>That location data stays on your device unless you export it or turn on optional iCloud backup.</li>
-            <li>Purchases go through Apple (and RevenueCat for entitlement checks). MileScope does not store card numbers.</li>
-            <li>On iOS, maps use Apple Maps (MapKit). Reverse geocoding on iOS uses Apple (via Expo Location / CLGeocoder). The production iOS build does not call the Google Geocoding API and does not embed a Google Maps API key for geocoding.</li>
-            <li>No selling of personal data. No ads. No third-party advertising or analytics trackers in the app.</li>
-            <li>Tax figures in the app are records and estimates for your own bookkeeping. They are not tax advice.</li>
+            <li>Trips, vehicles and odometer readings stay on your iPhone.</li>
+            <li>Location and motion are used only to notice when you drive and to measure the drive.</li>
+            <li>Nothing leaves the phone unless you export a file or turn on iCloud backup.</li>
+            <li>Maps and addresses come from Apple. MileScope does not call the Google Geocoding API on iPhone.</li>
+            <li>No ads, no analytics trackers, no selling of data.</li>
+            <li>Purchases go through Apple. RevenueCat checks whether Premium is active. Nobody at MileScope sees your card.</li>
         </ul>
 
-        <h2>Who operates MileScope</h2>
-        <p>MileScope is published by Dheeresha Parmar, an individual developer in the United States. Contact: <a href="support.html" data-legal-mailto data-legal-email>the support page</a>.</p>
+        <h2>Who runs MileScope</h2>
+        <p>MileScope is published by Dheeresha Parmar, an individual developer in the United States. Contact: <a href="mailto:milescope.app@gmail.com" data-legal-mailto data-legal-email>milescope.app@gmail.com</a>.</p>
 
-        <h2>No MileScope account</h2>
-        <p>You do not create a MileScope username or password. The app works from data stored on your phone (and, if you choose, in your private iCloud). Signing in to the App Store or using your Apple ID for purchases and optional iCloud backup is handled by Apple, not by a MileScope login system.</p>
-
-        <h2>Information stored on your device</h2>
-        <p>MileScope stores the following locally in SQLite (and related on-device preferences):</p>
-
-        <h3>Trips</h3>
+        <h2>What is stored on your iPhone</h2>
         <ul>
-            <li>Start and end coordinates, times, and distance</li>
-            <li>Optional route points along a drive</li>
-            <li>Addresses derived from reverse geocoding</li>
-            <li>Classification (business, personal, medical, charity, or unclassified, as the app supports)</li>
-            <li>Optional purpose and notes you type</li>
-            <li>Links to a vehicle when applicable</li>
+            <li><strong>Trips:</strong> start and end points, times, distance, the route, addresses looked up from those points, whether a trip is business or personal, and any notes you add.</li>
+            <li><strong>Vehicles:</strong> names, make, model, year and odometer readings you enter.</li>
+            <li><strong>Shifts:</strong> start and end times, the gig apps you pick, and pay or tips you type in.</li>
+            <li><strong>Settings:</strong> units, rates, places and rules you set, reminders, and whether Premium is active.</li>
+        </ul>
+        <p>If you import an old Google Timeline file, it is read on your iPhone and never uploaded.</p>
+
+        <h2>Location and motion</h2>
+        <p>With your permission, MileScope uses your location to detect drives and measure them, including when the app is closed if you allow Always. On iPhone it also reads Motion and Fitness activity (Core Motion), which tells the app when you are in a car so it can start and stop trips without draining the battery. Both are read through Apple's own frameworks. No third-party location or tracking SDK is in the app.</p>
+        <p>Location points are saved with your trips on the phone. They are not sent to MileScope or anyone else. You can turn Location or Motion off in the iPhone Settings app at any time; you can still add trips by hand.</p>
+
+        <h2>Face ID</h2>
+        <p>If you turn on App Lock, iOS asks for Face ID, Touch ID or your passcode. MileScope only learns whether it worked. Face and fingerprint data never reach the app.</p>
+
+        <h2>When data leaves your phone</h2>
+        <ul>
+            <li><strong>Exports and backups you share:</strong> a PDF, CSV or encrypted backup file goes wherever you send it from the share sheet.</li>
+            <li><strong>iCloud backup (optional):</strong> your trips, vehicles and shifts are copied to your private iCloud, tied to your Apple ID. Only you can read it.</li>
+            <li><strong>Maps and addresses:</strong> Apple Maps draws the map, and Apple turns trip points into street addresses. Apple receives those points for the lookup. Results are kept on the phone.</li>
+            <li><strong>Purchases:</strong> Apple handles payment. RevenueCat receives an anonymous ID, your App Store receipt, platform and app version so Premium can unlock.</li>
+            <li><strong>Offer codes:</strong> codes are entered in Apple's own sheet and checked by Apple.</li>
+            <li><strong>Invites:</strong> inviting a friend opens the share sheet with an App Store link. MileScope does not see who you send it to.</li>
+            <li><strong>Support email:</strong> if you email us, we get what you write. The app adds its version, iPhone model and iOS version to the draft, never your location.</li>
+        </ul>
+        <p>Those are the only outside services: Apple and RevenueCat. The app does not use Expo's over-the-air updates, so it does not contact Expo either.</p>
+
+        <h2>What we never do</h2>
+        <ul>
+            <li>Show ads or use advertising identifiers.</li>
+            <li>Track you across other apps or websites.</li>
+            <li>Sell or share your personal data or your location.</li>
         </ul>
 
-        <h3>Vehicles and odometer</h3>
-        <ul>
-            <li>Vehicle name and optional make, model, year</li>
-            <li>Odometer readings you enter</li>
-        </ul>
+        <h2>Not tax advice</h2>
+        <p>Mileage totals and deduction estimates are records for your own bookkeeping. They are not tax advice. Check your log and ask a tax professional when you need to.</p>
 
-        <h3>Other local data</h3>
-        <ul>
-            <li>Frequent locations and auto-classification rules you set</li>
-            <li>Settings (units, rates, tracking preferences, notifications, theme, work schedule, and similar)</li>
-            <li>Optional profile fields you choose to enter (such as a display name)</li>
-            <li>Local subscription status cached so the app knows whether Premium is active</li>
-            <li>Demo or sample trips if you use demo mode</li>
-            <li>Shift Mode records: start and end times, the gig apps you pick, and any pay or tips you enter</li>
-            <li>Possible missed drives you mark as not a drive</li>
-        </ul>
-        <p>Optional Timeline import files you choose are read on this device to rebuild past drives. Those files are not uploaded to MileScope.</p>
-        <p>Core tracking and reporting work offline from this local database.</p>
-        <p>Reminders and alerts, such as trip ended and the Still on shift check, are local notifications scheduled on your phone. MileScope does not use remote push notifications, so no device token or notification content is sent to a server.</p>
-
-        <h2>Location and background tracking</h2>
-        <p>With your permission, MileScope uses precise location (and, on iOS, related motion signals where available) to detect when a drive starts and stops, and to record mileage automatically, including when the app is in the background or not open (when you grant Always / background location).</p>
-        <div class="highlight">
-            <p>Location is collected for automatic mileage logging. It is stored on device as part of your trip records. It is not sent to MileScope servers. MileScope does not operate a server that receives your live location stream.</p>
-        </div>
-        <p>You can revoke location permission in system Settings. Without the required permissions, automatic tracking will not work; you can still add trips manually.</p>
-
-        <h2>When data can leave the device</h2>
-        <h3>Export</h3>
-        <p>You export a report (for example PDF or CSV) or share a backup file through the system share sheet. You choose where that file goes.</p>
-
-        <h3>Optional iCloud / CloudKit backup</h3>
-        <p>On iOS, you may enable backup to your private iCloud (CloudKit). That copy is associated with your Apple ID, not with a MileScope account. If you keep logs on the phone only, trip data is not pushed to iCloud by MileScope. When backup is on, it includes your shifts and the pay you entered, so they come back with your trips.</p>
-
-        <h3>Maps and reverse geocoding (iOS production build)</h3>
-        <ul>
-            <li>Maps: Apple Maps (MapKit). Map display may request map tiles from Apple.</li>
-            <li>Reverse geocoding and forward address lookup: Expo Location on iOS uses Apple's geocoder. Coordinates or address text are sent to Apple for that lookup. Results are cached on device.</li>
-            <li>The iOS geocoder path does not use the Google Geocoding HTTP API. A Google Maps key is not used for reverse geocoding on iOS.</li>
-        </ul>
-
-        <h3>Purchases</h3>
-        <p>Apple processes payment. RevenueCat receives an anonymous app user ID, App Store receipt / entitlement signals, platform, and app version so Premium can unlock. MileScope does not collect or store your credit card number.</p>
-
-        <h3>Support email</h3>
-        <p>If you send a message to <a href="support.html" data-legal-mailto data-legal-email>the support page</a>, you send whatever you put in that message (the in-app mail templates include app version, device, and OS; they are written not to include location).</p>
-
-        <h3>App Store updates and Expo over-the-air updates</h3>
-        <p>App Store binary updates are delivered by Apple. Expo Updates is present in the project but production <code>app.json</code> sets <code>updates.enabled</code> to false and <code>checkAutomatically</code> to NEVER, so the shipped binary does not contact Expo's update service. Trip GPS data is never part of an update check.</p>
-
-        <h2>Third parties that receive data (named)</h2>
-        <ul>
-            <li><strong>Apple</strong>: coordinates / address text for geocoding; map tile requests; payment and App Store account activity; optional CloudKit trip backups you enable.</li>
-            <li><strong>RevenueCat</strong>: anonymous app user ID, App Store receipts / entitlement status, platform, app version.</li>
-        </ul>
-        <p>Google is not a third-party recipient on the production iOS geocoding path. Expo Updates is disabled in the shipped config, so Expo does not receive update-check traffic from the production binary.</p>
-
-        <h2>Purchases and receipts</h2>
-        <p>Subscriptions are sold through the Apple App Store. Payment method and card details are handled by Apple. RevenueCat validates entitlements and receipts so the app can unlock Premium. MileScope does not store card numbers on device as payment card data, and does not run its own card vault.</p>
-
-        <h2>Ads, tracking, and sale of data</h2>
-        <ul>
-            <li>MileScope does not show third-party ads.</li>
-            <li>MileScope does not use third-party advertising identifiers for ads or cross-app tracking.</li>
-            <li>MileScope does not sell your personal data.</li>
-            <li>MileScope does not sell your location data.</li>
-        </ul>
-
-        <h2>How we use information</h2>
-        <p>On-device data is used to log and display trips, calculate mileage and deduction-style figures, show maps, classify trips, build exports you request, and remember settings and Premium status.</p>
-        <p>If you import a Timeline export file, MileScope reads that file on your iPhone only and does not upload it. Widget and Live Activity snapshots may use an App Group on the device so Lock Screen and Home Screen surfaces can show your miles without a MileScope server. Siri and Shortcuts requests to start or end a shift are handled on your iPhone through the same App Group.</p>
-        <div class="highlight">
-            <p><strong>Tax-related numbers in the app are records and estimates for your own use. They are not tax advice.</strong> MileScope does not guarantee any tax outcome, deduction amount, or IRS acceptance of your records. You are responsible for reviewing your log and consulting a tax professional when needed.</p>
-        </div>
-
-        <h2>Retention</h2>
-        <ul>
-            <li>Local SQLite data remains until you delete it in the app, clear it by wiping data, or remove it by uninstalling (subject to how your OS handles app storage).</li>
-            <li>Optional iCloud backup remains in your private CloudKit data until you remove it.</li>
-            <li>Apple and RevenueCat retain purchase records under their own policies.</li>
-        </ul>
-
-        <h2>How to delete all data</h2>
-        <ol>
-            <li>Open <strong>Settings</strong></li>
-            <li>Find <strong>Delete all data</strong> (near the bottom)</li>
-            <li>Confirm</li>
-        </ol>
-        <p>That removes trips, vehicles, settings, and related local data from the device. If you used iCloud backup, the wipe flow can also remove the private iCloud copy when you choose that option. Deletion cannot be undone from within MileScope.</p>
-        <p>Uninstalling the app also removes local app storage on the device. Store subscription billing is separate and is managed in your Apple ID Subscriptions.</p>
+        <h2>Keeping and deleting data</h2>
+        <p>Your data stays until you delete it. To delete everything, open Settings, tap Delete all data and confirm. If you used iCloud backup you can remove that copy in the same step. Deleting the app also removes its data from the phone. Apple and RevenueCat keep purchase records under their own policies. Subscriptions are managed in your Apple ID settings.</p>
 
         <h2>Children</h2>
-        <p>MileScope is not directed at children under 13. We do not knowingly collect personal information from children under 13. If you believe a child under 13 has used the app in a way that stored data on a device you control, delete the app data using Settings &gt; Delete all data, or contact <a href="support.html" data-legal-mailto data-legal-email>the support page</a>.</p>
+        <p>MileScope is not meant for children under 13, and we do not knowingly collect data from them.</p>
 
-        <h2>US privacy notes</h2>
-        <p>MileScope is built for use in the United States. Because trip logs stay on your device (and optionally in your private iCloud), MileScope does not maintain a cloud profile of your drives that you must request from us. You can access, export, and delete your data in the app as described above.</p>
-        <p>We do not sell personal information. We do not share personal information for cross-context behavioral advertising.</p>
+        <h2>Your rights in the US</h2>
+        <p>Because your trips live on your phone, there is no profile on our side to request. You can see, export and delete your data in the app at any time. We do not sell personal information or share it for advertising.</p>
 
         <h2>Changes</h2>
-        <p>If this policy changes in a material way, the effective date at the top will be updated and the current version will be posted at <a href="privacy.html" data-legal-base data-legal-path="privacy.html" data-legal-show-url="1">privacy.html</a>.</p>
+        <p>If this policy changes in a way that matters, the date at the top changes and the new version is posted at <a href="privacy.html" data-legal-base data-legal-path="privacy.html" data-legal-show-url="1">privacy.html</a>.</p>
 
         <h2>Contact</h2>
         <p>
-            <strong>Contact:</strong> <a href="support.html" data-legal-mailto data-legal-email>the support page</a><br>
+            <strong>Email:</strong> <a href="mailto:milescope.app@gmail.com" data-legal-mailto data-legal-email>milescope.app@gmail.com</a><br>
             <strong>Operator:</strong> Dheeresha Parmar (individual), United States<br>
-            <strong>Effective date:</strong> November 30, 2026
+            <strong>Effective date:</strong> December 6, 2026
         </p>
 
         <footer>
